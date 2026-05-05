@@ -1,0 +1,6 @@
+.DS_Store
+worker.log
+worker.pid
+*.bak
+*.bak.*
+.scratch
